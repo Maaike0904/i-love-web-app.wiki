@@ -58,3 +58,12 @@ gsap.to(".kubus, .cirkel", {x:100, stagger:{
 ```
 * Bij amount berekend hij zelf wanneer ze allemaal moeten animeren binnen 1 seconde
 * Bij from:end begint de animatie bij het einde en bij from: center begint de animatie vanuit het midden from:edges, begint het aan allebij de buitenkanten
+
+### [Course 8 - Why timelines are important](https://www.youtube.com/watch?v=79jvA8EypIU&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=11&ab_channel=snorklTV)
+```JS
+gsap.from("#demo", {duration:1, opacity:0});
+gsap.from("h1", {duration:1, delay:1, opacity:0, scale:0});
+gsap.from(".cirkel", {duration:0.5, delay:2, scale:0, stagger: 0.5});
+gsap.from("span", {duration:1, delay:5, opacity:0, xPercent: 100, ease:"bounce"});
+```
+Je kunt precies goed zien wat je wanneer wilt in laten starten en na elkaar.
