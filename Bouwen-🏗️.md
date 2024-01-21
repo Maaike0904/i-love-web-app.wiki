@@ -40,8 +40,33 @@ De demo waarin ik heb geoefend staat [hier](https://codepen.io/maaike-verplancke
 gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
 ```
 ### [Course 4 - from/to](https://www.youtube.com/watch?v=fXfI5qkF8dU&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=5&ab_channel=snorklTV)
-[Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
+> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
 ```JS
 gsap.fromTo(".kubus", {x:700, y:400, opacity:0}, {x:400, y:200, scale:3, opacity:1, duration:3});
 ```
+
+### [Course 5 - Delay & Repeat](https://www.youtube.com/watch?v=g3XhDitmvh8&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=7&ab_channel=snorklTV)
+> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
+```JS
+gsap.to(".kubus", {duration:2, x:600, repeat:-1, yoyo:true});
+```
+Repeat:-1; houd in dat het een infinite repeat is. Hij blijft dus heen en weer gaan i.c.m. de yoyo attribuut. Yoyo stuurt hem weer terug naar het beginpunt. 
+
+### [Course 6 - Ease](https://www.youtube.com/watch?v=GDl2SS1lT4A&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=8&ab_channel=snorklTV)
+> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
+```JS
+gsap.to(".kubus", {duration:2, x:600, ease:"back(6)"});
+gsap.to(".cirkel", {duration:2, x:600, ease:"linear"});
+```
+* Verschillende eases: bounce.in, bounce.inOut (bounce.out is al standaard bounce), elastic, linear, back
+* Back(6) betekend een "overshoot" van 6 (gaat er eerst 6 overheen en gaat daarna terug)
+
+### [Course 7 - Ease curves](https://www.youtube.com/watch?v=WneTI9IHgRw&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=9&ab_channel=snorklTV)
+> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
+> [Documentatie over eases](https://gsap.com/docs/v3/Eases/) - Hierin kun je je ease visualiseren.
+```JS
+gsap.to(".kubus", {duration:2, x:600, ease:"back(6)"});
+gsap.to(".cirkel", {duration:2, x:600, ease:"linear"});
+```
+
 
