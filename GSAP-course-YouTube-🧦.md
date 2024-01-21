@@ -45,6 +45,16 @@ gsap.to(".cirkel", {duration:2, x:600, ease:"linear"});
 * Back(6) betekend een "overshoot" van 6 (gaat er eerst 6 overheen en gaat daarna terug)
 
 ### [Course 7 - Ease curves](https://www.youtube.com/watch?v=WneTI9IHgRw&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=9&ab_channel=snorklTV)
-> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
-<br> [Documentatie over eases](https://gsap.com/docs/v3/Eases/) - Hierin kun je je ease visualiseren.
+> [Documentatie over eases](https://gsap.com/docs/v3/Eases/) - Hierin kun je je ease visualiseren.
 <img width="513" alt="Scherm­afbeelding 2024-01-21 om 22 49 10" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/cb29cc72-c0e0-465d-861c-d96ae5434ff9">
+
+### [Course 7 - Stagger](https://www.youtube.com/watch?v=xrxDiS8-knc&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=10&ab_channel=snorklTV)
+> [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
+```JS
+gsap.to(".kubus, .cirkel", {x:100, stagger:{
+  amount:0.2, 
+  from:"edges"
+}});
+```
+* Bij amount berekend hij zelf wanneer ze allemaal moeten animeren binnen 1 seconde
+* Bij from:end begint de animatie bij het einde en bij from: center begint de animatie vanuit het midden from:edges, begint het aan allebij de buitenkanten
