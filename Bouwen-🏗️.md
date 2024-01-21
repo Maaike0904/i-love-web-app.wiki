@@ -39,4 +39,9 @@ De demo waarin ik heb geoefend staat [hier](https://codepen.io/maaike-verplancke
 ```JS
 gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
 ```
+### [Course 4](https://www.youtube.com/watch?v=fXfI5qkF8dU&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=5&ab_channel=snorklTV)
+
+```JS
+gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
+```
 
