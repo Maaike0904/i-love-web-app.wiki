@@ -46,5 +46,5 @@ gsap.to(".cirkel", {duration:2, x:600, ease:"linear"});
 
 ### [Course 7 - Ease curves](https://www.youtube.com/watch?v=WneTI9IHgRw&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=9&ab_channel=snorklTV)
 > [Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
-> [Documentatie over eases](https://gsap.com/docs/v3/Eases/) - Hierin kun je je ease visualiseren.
+<br> > [Documentatie over eases](https://gsap.com/docs/v3/Eases/) - Hierin kun je je ease visualiseren.
 <img width="513" alt="Scherm­afbeelding 2024-01-21 om 22 49 10" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/cb29cc72-c0e0-465d-861c-d96ae5434ff9">
