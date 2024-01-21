@@ -33,9 +33,10 @@ Je kunt ook tijdlijnen in elkaar nesten.
 
 ### [Course 3](https://www.youtube.com/watch?v=OsHZfGtF29w&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=4&ab_channel=snorklTV)
 De demo waarin ik heb geoefend staat [hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ?editors=0010).
-<img width="395" alt="Scherm­afbeelding 2024-01-21 om 22 21 13" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/ee4f2715-b3ef-43ed-ac01-003c5a8f13e0">
+<br><img width="395" alt="Scherm­afbeelding 2024-01-21 om 22 21 13" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/ee4f2715-b3ef-43ed-ac01-003c5a8f13e0">
 <img width="391" alt="Scherm­afbeelding 2024-01-21 om 22 22 08" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/83e3e6cd-46f4-4428-91c2-e52e9c3a55ab">
 
 ```JS
 gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
 ```
+
