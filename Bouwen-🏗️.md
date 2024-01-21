@@ -40,8 +40,8 @@ De demo waarin ik heb geoefend staat [hier](https://codepen.io/maaike-verplancke
 gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
 ```
 ### [Course 4 - from/to](https://www.youtube.com/watch?v=fXfI5qkF8dU&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=5&ab_channel=snorklTV)
-
+[Hier](https://codepen.io/maaike-verplancke/pen/MWxoVEQ) heb ik in geoefend
 ```JS
-gsap.to(".kubus", {x:400, y:200, scale:3, rotation:360, duration:3});
+gsap.fromTo(".kubus", {x:700, y:400, opacity:0}, {x:400, y:200, scale:3, opacity:1, duration:3});
 ```
 
