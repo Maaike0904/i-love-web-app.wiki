@@ -15,8 +15,13 @@
 > Bron: https://www.youtube.com/watch?v=SqcY0GlETPk&ab_channel=ProgrammingwithMosh
 
 ## GSAP couse YouTube
-[Course 1](https://www.youtube.com/watch?v=07-C8p3dSjw&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=2&ab_channel=snorklTV):
+### [Course 1](https://www.youtube.com/watch?v=07-C8p3dSjw&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=2&ab_channel=snorklTV):
 ```JS
 gsap.to("h1", {x:400});
 ```
 Met deze ene regel verplaats je de H1 op de x-as met 400 pixels naar rechts.
+
+### [Course 2](https://www.youtube.com/watch?v=u4hHfLrb7iQ&list=PLSkIx8U0TMvgH2PEokYLIxofdb1L9cJjz&index=3&ab_channel=snorklTV)
+```JS
+
+```
