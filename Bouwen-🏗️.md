@@ -17,14 +17,22 @@
 ## GSAP animatie
 ```JS
 <script>
+// Hier worden de benodigde functies en bibliotheken geïmporteerd. onMounted en onUnmounted zijn lifecycle hooks in Vue, en ref wordt gebruikt om een reactieve referentie te maken.
 import { onMounted, onUnmounted, ref } from "vue";
 import gsap from "gsap";
 
+// In Vue 3 wordt de setup functie gebruikt voor het instellen van het component. Hier worden de variabelen en lifecycle hooks gedefinieerd.
+// Reactive Referentie voor het Hoofdelement:
 export default {
   setup() {
+    // Er wordt een reactieve referentie genaamd main gemaakt. Dit wordt waarschijnlijk gebruikt om het hoofdelement van de component te vertegenwoordigen.
     const main = ref();
 
+    // De onMounted hook wordt gebruikt om code uit te voeren wanneer het component is gemonteerd op de DOM. Alles binnen deze hook zal worden uitgevoerd zodra het component klaar is om te worden getoond.
     onMounted(() => {
+
+// Hier wordt een animatie gedefinieerd met gsap. Het target van de animatie is alle h1 elementen. De animatie duurt 1 seconde, heeft een vertraging van 1 seconde, begint met een opacity van 0 en een schaal van 0.
+// Er zijn nog twee vergelijkbare animaties die verschillende elementen targeten: .blog-button en .project-button. Ze hebben verschillende duur, vertraging, en schaalwaarden.
       gsap.from("h1", {
         duration: 1,
         delay: 1,
