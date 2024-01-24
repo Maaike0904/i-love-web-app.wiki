@@ -14,6 +14,40 @@
 
 > Bron: https://www.youtube.com/watch?v=SqcY0GlETPk&ab_channel=ProgrammingwithMosh
 
+## GSAP animatie
+```JS
+<script>
+import { onMounted, onUnmounted, ref } from "vue";
+import gsap from "gsap";
 
+export default {
+  setup() {
+    const main = ref();
 
+    onMounted(() => {
+      gsap.from("h1", {
+        duration: 1,
+        delay: 1,
+        opacity: 0,
+        scale: 0,
+      });
+
+      gsap.from(".blog-button", {
+        duration: 0.5,
+        delay: 1,
+        scale: 0,
+        stagger: 1,
+      });
+
+      gsap.from(".project-button", {
+        duration: 0.5,
+        delay: 2.5,
+        scale: 0,
+        stagger: 0.5,
+      });
+    });
+  },
+};
+</script>
+```
 
