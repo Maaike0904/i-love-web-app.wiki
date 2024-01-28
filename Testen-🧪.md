@@ -47,3 +47,13 @@ Ik heb Aria labels toegevoegd aan de navigatiebar zodat de screenreader fijner v
       </ul>
     </nav>
 ```
+<img width="640" alt="Scherm­afbeelding 2024-01-28 om 11 24 04" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/09fd577e-fdb9-42b4-ba1e-4548f6d1b671">
+
+## Lettergroottes
+Je lettergrootte moet minimaal 16px groot zijn. 
+Mijn letters zijn allemaal groter dan 16 pixels. Dit is mijn kleinste font:
+<img width="474" alt="Scherm­afbeelding 2024-01-28 om 11 43 04" src="https://github.com/Maaike0904/i-love-web-app/assets/112861144/b39b88b3-70dd-4d0a-845d-5a24e1613cf8">
+
+## Regellengte
+Ik heb dit vlak ingesteld op max width
+
