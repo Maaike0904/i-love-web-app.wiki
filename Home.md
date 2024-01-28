@@ -1,5 +1,5 @@
 * [Analyseren](https://github.com/Maaike0904/i-love-web-app/wiki/Analyseren-%F0%9F%91%80) 👀 
 * Ontwerpen 🎨 
-* Bouwen 🏗️ 
+* [Bouwen](https://github.com/Maaike0904/i-love-web-app/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F) 🏗️ 
 * Integreren 🖥️ 
 * Testen 👤
